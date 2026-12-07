@@ -1,0 +1,28 @@
+{
+  "rows": 178,
+  "n_features": 13,
+  "missing_cells": 0,
+  "duplicate_rows": 0,
+  "constant_columns": [],
+  "iqr_outlier_cells": 21,
+  "outliers_by_column": {
+    "malic_acid": 3,
+    "ash": 3,
+    "alcalinity_of_ash": 4,
+    "magnesium": 4,
+    "proanthocyanins": 2,
+    "color_intensity": 4,
+    "hue": 1
+  },
+  "class_counts": {
+    "0": 59,
+    "1": 71,
+    "2": 48
+  },
+  "rows_after_dedup": 178,
+  "split_sizes": {
+    "train": 124,
+    "val": 27,
+    "test": 27
+  }
+}

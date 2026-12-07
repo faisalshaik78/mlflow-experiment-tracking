@@ -1,0 +1,9 @@
+{
+  "registered_model": "wine-best-model",
+  "version": 1,
+  "alias": "champion",
+  "run_name": "svc_rbf",
+  "run_id": "944da2606e444c90baa4671daf37c098",
+  "cv_f1_mean": 0.9923809523809524,
+  "test_f1_macro": 0.9764982373678026
+}
